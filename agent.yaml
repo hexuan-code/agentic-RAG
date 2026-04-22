@@ -1,0 +1,70 @@
+# llm:
+#   provider: openai
+#   model: gpt-4o-mini
+#   temperature: 0.1
+#   apiBase: ""
+#   apiKey: ""
+
+# embeddings:
+#   provider: openai
+#   model: text-embedding-3-small
+#   apiBase: ""
+#   apiKey: ""
+
+
+# llm:
+#   provider: zhipu
+#   model: glm-4-flash
+
+# embeddings:
+#   provider: zhipu
+#   model: embedding-3
+
+
+llm:
+  provider: ollama
+  model: qwen3:8b
+  apiBase: http://localhost:11434
+
+embeddings:
+  provider: ollama
+  model: nomic-embed-text:latest
+  apiBase: http://localhost:11434
+
+
+
+workspace:
+  root_dir: workspace
+  data_dir: workspace/data
+  index_dir: workspace/knowledge/index
+  skills_dir: workspace/skills
+  history_dir: workspace/history
+
+rag:
+  top_k: 5
+  chunk_size: 700
+  chunk_overlap: 80
+  parent_chunk_size: 1400
+  child_chunk_size: 350
+  context_compress_threshold_chars: 12000
+
+agent:
+  max_web_results: 5
+  prefer_web_for_freshness: true
+  always_enabled_skills: []
+
+tools:
+  mcpServers:
+    firecrawl-mcp:
+      command: npx
+      args:
+        - -y
+        - firecrawl-mcp
+      env:
+        FIRECRAWL_API_KEY: ${FIRECRAWL_API_KEY}
+      enabledTools:
+        - firecrawl_search
+        - firecrawl_scrape
+        - firecrawl_map
+        - firecrawl_crawl
+      toolTimeout: 45

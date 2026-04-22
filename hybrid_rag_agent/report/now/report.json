@@ -1,0 +1,124 @@
+{
+  "sample_size": 10,
+  "used_docs_from_corpus": 23,
+  "missing_evidence_urls": 0,
+  "ingest_stats": {
+    "documents": 23,
+    "parent_chunks": 86,
+    "child_chunks": 807
+  },
+  "exact_accuracy": 0.7,
+  "relaxed_accuracy": 0.7,
+  "results": [
+    {
+      "index": 1,
+      "query": "Who is the individual associated with the cryptocurrency industry facing a criminal trial on fraud and conspiracy charges, as reported by both The Verge and TechCrunch, and is accused by prosecutors of committing fraud for personal gain?",
+      "gold": "Sam Bankman-Fried",
+      "pred": "Sam Bankman-Fried",
+      "exact": true,
+      "relaxed": true,
+      "citations": 6,
+      "elapsed_sec": 58.498,
+      "error": ""
+    },
+    {
+      "index": 2,
+      "query": "Which individual is implicated in both inflating the value of a Manhattan apartment to a figure not yet achieved in New York City's real estate history, according to 'Fortune', and is also accused of adjusting this apartment's valuation to compensate for a loss in another asset's worth, as reported by 'The Age'?",
+      "gold": "Donald Trump",
+      "pred": "Donald Trump",
+      "exact": true,
+      "relaxed": true,
+      "citations": 6,
+      "elapsed_sec": 60.492,
+      "error": ""
+    },
+    {
+      "index": 3,
+      "query": "Who is the figure associated with generative AI technology whose departure from OpenAI was considered shocking according to Fortune, and is also the subject of a prevailing theory suggesting a lack of full truthfulness with the board as reported by TechCrunch?",
+      "gold": "Sam Altman",
+      "pred": "Sam Altman",
+      "exact": true,
+      "relaxed": true,
+      "citations": 10,
+      "elapsed_sec": 63.066,
+      "error": ""
+    },
+    {
+      "index": 4,
+      "query": "Do the TechCrunch article on software companies and the Hacker News article on The Epoch Times both report an increase in revenue related to payment and subscription models, respectively?",
+      "gold": "Yes",
+      "pred": "No",
+      "exact": false,
+      "relaxed": false,
+      "citations": 7,
+      "elapsed_sec": 91.672,
+      "error": ""
+    },
+    {
+      "index": 5,
+      "query": "Which online betting platform provides a welcome bonus of up to $1000 in bonus bets for new customers' first losses, runs NBA betting promotions, and is anticipated to extend the same sign-up offer to new users in Vermont, as reported by both CBSSports.com and Sporting News?",
+      "gold": "Caesars Sportsbook",
+      "pred": "",
+      "exact": false,
+      "relaxed": false,
+      "citations": 0,
+      "elapsed_sec": 163.319,
+      "error": "timed out"
+    },
+    {
+      "index": 6,
+      "query": "Who is the individual alleged to have built a thriving crypto exchange on falsehoods and is accused by the prosecution of committing fraud for personal gain, as reported by both Fortune and TechCrunch?",
+      "gold": "Sam Bankman-Fried",
+      "pred": "Sam Bankman-Fried",
+      "exact": true,
+      "relaxed": true,
+      "citations": 5,
+      "elapsed_sec": 58.125,
+      "error": ""
+    },
+    {
+      "index": 7,
+      "query": "Does the TechCrunch article on Twitch's subscription revenue split policy indicate a different monetization strategy compared to the TechCrunch article on Beeper's plans for Beeper Mini subscriptions?",
+      "gold": "Yes",
+      "pred": "Yes",
+      "exact": true,
+      "relaxed": true,
+      "citations": 5,
+      "elapsed_sec": 57.163,
+      "error": ""
+    },
+    {
+      "index": 8,
+      "query": "Does 'The New York Times' article attribute the success of the Buffalo Bills' defense to the contributions of Jordan Poyer, while the 'Sporting News' article suggests that the Baltimore Ravens' defense needs to improve before their game against the Cincinnati Bengals?",
+      "gold": "Yes",
+      "pred": "No",
+      "exact": false,
+      "relaxed": false,
+      "citations": 7,
+      "elapsed_sec": 66.392,
+      "error": ""
+    },
+    {
+      "index": 9,
+      "query": "What is the name of the organization discussed in TechCrunch articles that, despite its financial instability, is recognized for creating ChatGPT, which is both a priority and a platform for ongoing innovations, and is planning to enhance its capabilities with the release of GPT-4 and associated APIs?",
+      "gold": "OpenAI",
+      "pred": "OpenAI",
+      "exact": true,
+      "relaxed": true,
+      "citations": 6,
+      "elapsed_sec": 64.666,
+      "error": ""
+    },
+    {
+      "index": 10,
+      "query": "Which company, as reported by both TechCrunch and The Verge, has spent billions to maintain its default search engine status on various platforms and is also accused of harming news publishers’ revenue through its business practices?",
+      "gold": "Google",
+      "pred": "Google",
+      "exact": true,
+      "relaxed": true,
+      "citations": 7,
+      "elapsed_sec": 57.682,
+      "error": ""
+    }
+  ]
+}

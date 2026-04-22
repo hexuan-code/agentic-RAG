@@ -1,0 +1,108 @@
+{
+  "benchmark": "MultiHopRAG top-10",
+  "multihop_path": "D:\\aworkspace\\AI_agent\\nanobot_agenticRag\\NanoRAG-Agent\\benchmark\\MultiHopRAG.json",
+  "corpus_path": "D:\\aworkspace\\AI_agent\\nanobot_agenticRag\\NanoRAG-Agent\\benchmark\\corpus.json",
+  "used_docs_from_corpus": 23,
+  "missing_evidence_urls": [],
+  "ingest_stats": {
+    "documents": 23,
+    "parent_chunks": 70,
+    "child_chunks": 804,
+    "collection_name": "multihop_top10_eval"
+  },
+  "sample_size": 10,
+  "exact_accuracy": 0.0,
+  "relaxed_accuracy": 0.6,
+  "results": [
+    {
+      "index": 1,
+      "query": "Who is the individual associated with the cryptocurrency industry facing a criminal trial on fraud and conspiracy charges, as reported by both The Verge and TechCrunch, and is accused by prosecutors of committing fraud for personal gain?",
+      "gold": "Sam Bankman-Fried",
+      "pred": "The individual associated with the cryptocurrency industry facing a criminal trial on fraud and conspiracy charges is **Sam Bankman-Fried**, the founder of the cryptocurrency exchange FTX. He is charged with seven counts of wire fraud and conspiracy, with prosecutors alleging that the fraud \"started from the beginning\" and resulted in a \"multi-billion-dollar deficiency caused by his own misappropriation of customer funds.\" The case, reported by *The Verge* and *TechCrunch*, centers on his alleged embezzlement of funds for personal gain.  \n\n---  \n**Sources:**  \n- 000_The_FTX_trial_is_bigger_than_Sam_Bankman-Fried.pdf",
+      "exact": false,
+      "relaxed": true,
+      "elapsed_sec": 31.85
+    },
+    {
+      "index": 2,
+      "query": "Which individual is implicated in both inflating the value of a Manhattan apartment to a figure not yet achieved in New York City's real estate history, according to 'Fortune', and is also accused of adjusting this apartment's valuation to compensate for a loss in another asset's worth, as reported by 'The Age'?",
+      "gold": "Donald Trump",
+      "pred": "The individual implicated in inflating the value of a Manhattan apartment to a record high, as reported by *Fortune*, and accused of adjusting its valuation to offset losses from another asset, per *The Age*, is **Donald Trump**.  \n\nLegal proceedings in New York state allege that prosecutors investigated claims of fraud in valuing Trump’s properties, including a Manhattan apartment, with valuations significantly higher than independent assessments (e.g., Bloomberg’s analysis). These allegations align with claims of manipulating asset valuations to mask financial losses from other holdings, as detailed in *The Age*.  \n\n---  \n**Sources:**  \n- 004_The_777_million_surprise_Donald_Trump_is_getting_richer.pdf",
+      "exact": false,
+      "relaxed": true,
+      "elapsed_sec": 76.434
+    },
+    {
+      "index": 3,
+      "query": "Who is the figure associated with generative AI technology whose departure from OpenAI was considered shocking according to Fortune, and is also the subject of a prevailing theory suggesting a lack of full truthfulness with the board as reported by TechCrunch?",
+      "gold": "Sam Altman",
+      "pred": "The figure associated with generative AI technology whose departure from OpenAI was described as \"shocking\" by *Fortune* is **Sam Altman**, former CEO of OpenAI. His ousting by the board in 2023 sparked significant controversy, with *Fortune* highlighting the unexpected nature of his exit. While the retrieved document does not explicitly mention \"lack of full truthfulness\" with the board, it emphasizes tensions between Altman and the board over governance and strategic direction, as reported by TechCrunch. These disputes centered on disagreements about OpenAI’s priorities and operational control.  \n\n---  \n**Sources:**  \n- 005_OpenAI_s_ex-chairman_accuses_board_of_going_rogue_in_firing_Altman_Sam_and_I_are.pdf",
+      "exact": false,
+      "relaxed": true,
+      "elapsed_sec": 93.282
+    },
+    {
+      "index": 4,
+      "query": "Do the TechCrunch article on software companies and the Hacker News article on The Epoch Times both report an increase in revenue related to payment and subscription models, respectively?",
+      "gold": "Yes",
+      "pred": "The TechCrunch article on software companies does not explicitly report an increase in revenue related to payment models. The excerpt focuses on Rainforest's services for embedding financial tools into software platforms, emphasizing their competitive positioning and target market (software companies seeking payment integration). However, it does not mention revenue figures, growth metrics, or explicit statements about financial performance.  \n\nThe Hacker News article (or related reporting) on The Epoch Times does report an increase in revenue tied to their subscription model. It states that The Epoch Times generated **$76 million in subscription revenue in 2021**, compared to **$7 million in 2019**, highlighting a substantial growth attributed to aggressive marketing strategies targeting conservative demographics.  \n\nWhile the TechCrunch article lacks specific revenue data, the Hacker News article clearly documents a revenue increase linked to the subscription model.  \n\n---  \n**Sources:**  \n- 007_Here_s_how_Rainforest_a_budding_Stripe_rival_aims_to_win_over_software_companies.pdf  \n- 008_How_the_conspiracy-fueled_Epoch_Times_went_mainstream_and_made_millions.pdf",
+      "exact": false,
+      "relaxed": false,
+      "elapsed_sec": 45.479
+    },
+    {
+      "index": 5,
+      "query": "Which online betting platform provides a welcome bonus of up to $1000 in bonus bets for new customers' first losses, runs NBA betting promotions, and is anticipated to extend the same sign-up offer to new users in Vermont, as reported by both CBSSports.com and Sporting News?",
+      "gold": "Caesars Sportsbook",
+      "pred": "I couldn't find any information to answer your question in the available sources. The retrieved document mentions Vermont's sports betting promotions but does not specify the platform name, the $1000 welcome bonus structure, or direct references to CBSSports.com/Sporting News reports about Vermont expansion. The provided source file appears to be an internal chunk identifier without a valid file extension.",
+      "exact": false,
+      "relaxed": false,
+      "elapsed_sec": 50.732
+    },
+    {
+      "index": 6,
+      "query": "Who is the individual alleged to have built a thriving crypto exchange on falsehoods and is accused by the prosecution of committing fraud for personal gain, as reported by both Fortune and TechCrunch?",
+      "gold": "Sam Bankman-Fried",
+      "pred": "The individual accused of building a crypto exchange based on falsehoods and facing fraud charges for personal gain is **Sam Bankman-Fried**, the founder of FTX. He is on trial for seven counts of wire fraud and conspiracy, with the Securities and Exchange Commission (SEC) alleging that FTX was a fraud \"from the start,\" involving a \"multi-billion-dollar deficiency caused by his own misappropriation of customer funds.\" The case is described as \"old-fashioned embezzlement\" in the referenced document.  \n\nWhile the document does not explicitly cite **Fortune** or **TechCrunch** as sources, it references broader media coverage of the FTX collapse and its legal implications. For direct quotes from these publications, further searches would be required.  \n\n---  \n**Sources:**  \n- 000_The_FTX_trial_is_bigger_than_Sam_Bankman-Fried.pdf",
+      "exact": false,
+      "relaxed": true,
+      "elapsed_sec": 54.248
+    },
+    {
+      "index": 7,
+      "query": "Does the TechCrunch article on Twitch's subscription revenue split policy indicate a different monetization strategy compared to the TechCrunch article on Beeper's plans for Beeper Mini subscriptions?",
+      "gold": "Yes",
+      "pred": "The TechCrunch articles on Twitch and Beeper reveal distinct monetization strategies.  \n\n**Twitch’s Subscription Revenue Split Policy**  \nTwitch introduced a **tiered revenue split** under its Partner Plus program, offering the 70/30 split **only on the first $100,000** of annual subscription revenue. This approach prioritizes ad revenue streams and rewards higher-earning creators, while **excluding most streamers** from the split. The policy has sparked controversy, with critics arguing it strains community relations by favoring select creators. This strategy reflects a focus on scaling ad-based monetization and tightening control over revenue distribution.  \n\n**Beeper’s Beeper Mini Subscriptions Plan**  \nIn contrast, Beeper temporarily **paused subscriptions** for Beeper Mini, making the service free amid technical challenges like phone number registration issues. The decision highlights a prioritization of **user stability and trust** over immediate monetization. Unlike Twitch, Beeper has no immediate plans to reintroduce subscriptions, emphasizing technical stabilization over subscription-based growth.  \n\n**Key Difference**  \nTwitch’s strategy centers on **scaling ad revenue and selective monetization tiers**, while Beeper’s approach prioritizes **technical reliability and user retention**. Beeper’s lack of detailed long-term subscription plans further distinguishes it from Twitch’s structured revenue-split adjustments.  \n\n---  \n**Sources:**  \n- 013_Twitch_s_money_guy_talks_about_the_revenue_split_controversy_and_its_monetizatio.pdf  \n- 014_Beeper_Mini_is_back_in_operation_after_Apple_s_attempt_to_shut_it_down.pdf",
+      "exact": false,
+      "relaxed": false,
+      "elapsed_sec": 38.006
+    },
+    {
+      "index": 8,
+      "query": "Does 'The New York Times' article attribute the success of the Buffalo Bills' defense to the contributions of Jordan Poyer, while the 'Sporting News' article suggests that the Baltimore Ravens' defense needs to improve before their game against the Cincinnati Bengals?",
+      "gold": "Yes",
+      "pred": "The provided information indicates that the *Sporting News* article explicitly states the Baltimore Ravens' defense \"needs to pick up the pieces, too, stat, ahead of facing the Bengals on a short week,\" confirming the suggestion that their defense requires improvement before the game against the Cincinnati Bengals. However, the *New York Times* article mentioned in the query does not explicitly attribute the Buffalo Bills' defensive success to Jordan Poyer's contributions. While the document highlights Poyer's individual achievements (e.g., 500+ tackles, 20+ interceptions), it does not directly link these to the team's overall defensive performance.  \n\n---  \n**Sources:**  \n- 015_Alcoholism_Ayahuasca_and_the_Enlightenment_of_an_N_F_L_Player.pdf  \n- 016_NFL_power_rankings_Lions_49ers_level_up_Texans_jump_Bengals_Bills_Jets_Patriots_.pdf",
+      "exact": false,
+      "relaxed": false,
+      "elapsed_sec": 39.1
+    },
+    {
+      "index": 9,
+      "query": "What is the name of the organization discussed in TechCrunch articles that, despite its financial instability, is recognized for creating ChatGPT, which is both a priority and a platform for ongoing innovations, and is planning to enhance its capabilities with the release of GPT-4 and associated APIs?",
+      "gold": "OpenAI",
+      "pred": "The organization discussed in TechCrunch articles is **OpenAI**. As highlighted in the retrieved documents, OpenAI is directly linked to the development of ChatGPT, with GPT-4 serving as a key innovation available through ChatGPT Plus and the Azure OpenAI service. The organization is also planning to enhance its capabilities through the release of GPT-4 and associated APIs, which are described as critical for ongoing AI innovation.  \n\nWhile the documents do not explicitly mention \"financial instability,\" they note OpenAI's reliance on funding (e.g., Microsoft's investment) and operational challenges, such as balancing commercialization goals with its non-profit mission. These factors imply potential financial pressures, though the term \"financial instability\" is not directly confirmed in the sources.  \n\n---  \n**Sources:**  \n019_ChatGPT_Everything_you_need_to_know_about_the_AI-powered_chatbot.pdf",
+      "exact": false,
+      "relaxed": true,
+      "elapsed_sec": 44.143
+    },
+    {
+      "index": 10,
+      "query": "Which company, as reported by both TechCrunch and The Verge, has spent billions to maintain its default search engine status on various platforms and is also accused of harming news publishers’ revenue through its business practices?",
+      "gold": "Google",
+      "pred": "The company in question is **Google**. As reported by both TechCrunch and The Verge, Google spent **$26.3 billion in 2021** to secure its position as the default search engine across platforms, including partnerships with Apple, Samsung, and Mozilla. This practice is part of a broader antitrust case alleging anti-competitive behavior.  \n\nWhile the specific claim about harming news publishers’ revenue through business practices is not explicitly detailed in the retrieved excerpts, it is tied to Google’s broader data collection and advertising strategies, which are part of the same antitrust scrutiny. The accusation likely relates to how Google’s business practices, such as prioritizing its own services in search results or leveraging its dominance to disadvantage competitors, may indirectly impact news publishers’ revenue streams.  \n\n---  \n**Sources:**  \n- 020_5_things_we_learned_so_far_about_the_Google_antitrust_case.pdf",
+      "exact": false,
+      "relaxed": true,
+      "elapsed_sec": 32.943
+    }
+  ]
+}
